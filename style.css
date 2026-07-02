@@ -1,0 +1,240 @@
+/* Google Font */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:'Inter',sans-serif;
+    background:#121212;
+    color:white;
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    padding:30px;
+}
+
+.player{
+    width:100%;
+    max-width:420px;
+    background:#181818;
+    border-radius:22px;
+    padding:30px;
+    box-shadow:0 15px 40px rgba(0,0,0,.45);
+}
+
+.album-section{
+    text-align:center;
+}
+
+.album-art{
+    width:220px;
+    height:220px;
+    margin:0 auto 25px;
+    border-radius:18px;
+    overflow:hidden;
+    box-shadow:0 15px 35px rgba(0,0,0,.5);
+    transition:transform .3s ease;
+}
+
+.album-art:hover{
+    transform:scale(1.03);
+}
+
+.album-art img{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+    display:block;
+}
+
+h1{
+    font-size:30px;
+    margin-bottom:8px;
+}
+
+.artist{
+    color:#b3b3b3;
+    margin-bottom:25px;
+}
+
+#playBtn{
+    background:#1DB954;
+    color:white;
+
+    border:none;
+
+    padding:14px 30px;
+
+    border-radius:999px;
+
+    font-size:16px;
+
+    cursor:pointer;
+
+    transition:.25s;
+}
+
+#playBtn:hover{
+    transform:scale(1.05);
+}
+
+.progress-bar{
+    width:100%;
+    height:6px;
+
+    background:#333;
+
+    border-radius:50px;
+
+    margin:30px 0;
+}
+
+.progress{
+    width:0%;
+    height:100%;
+
+    background:#1DB954;
+
+    border-radius:50px;
+}
+
+.track-section{
+    margin-top:25px;
+}
+
+.track-section h2,
+.lyrics-section h2{
+    margin-bottom:15px;
+}
+
+#trackList{
+    list-style:none;
+}
+
+#trackList li{
+
+    padding:12px 14px;
+
+    margin-bottom:10px;
+
+    background:#222;
+
+    border-radius:10px;
+
+    transition:.25s;
+
+    cursor:pointer;
+}
+
+#trackList li:hover{
+    background:#2d2d2d;
+}
+
+.lyrics-section{
+    margin-top:30px;
+}
+
+#lyricsBox{
+
+    background:#222;
+
+    min-height:120px;
+
+    padding:18px;
+
+    border-radius:12px;
+
+    line-height:1.6;
+
+    color:#d8d8d8;
+}
+/* ===== Album Track List ===== */
+
+.track{
+    display:flex;
+    align-items:center;
+    gap:15px;
+    padding:12px 14px;
+    margin-bottom:10px;
+    background:#222;
+    border-radius:12px;
+    cursor:pointer;
+    transition:all .25s ease;
+}
+
+.track:hover{
+    background:#2d2d2d;
+    transform:translateX(5px);
+}
+
+.track-number{
+    font-size:18px;
+    font-weight:700;
+    color:#1DB954;
+    width:28px;
+    text-align:center;
+}
+
+.track-info{
+    display:flex;
+    flex-direction:column;
+}
+
+.track-name{
+    font-size:16px;
+    font-weight:600;
+    color:#fff;
+}
+
+.track-time{
+    font-size:13px;
+    color:#9b9b9b;
+    margin-top:2px;
+}
+.track.active{
+    background:#1DB954;
+}
+
+.track.active .track-number,
+.track.active .track-name,
+.track.active .track-time{
+    color:white;
+}
+#currentTrack{
+    margin-bottom:12px;
+    color:#1DB954;
+    font-size:20px;
+}
+
+#currentMessage{
+    line-height:1.6;
+    color:#ddd;
+}
+#lyricsBox {
+    opacity: 1;
+    transition: opacity 0.2s ease;
+}
+
+#lyricsBox.show {
+    opacity: 1;
+}
+
+#lyricsBox:not(.show) {
+    opacity: 0.4;
+}
+.track.clicked {
+    transform: scale(1.03);
+    transition: transform 0.2s ease;
+}
+#completionMessage {
+    margin-top: 10px;
+    color: #1DB954;
+    font-size: 14px;
+    text-align: center;
+    font-weight: 500;
+}
